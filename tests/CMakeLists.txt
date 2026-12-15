@@ -12,8 +12,8 @@ target_include_directories(${DMOD_MODULE_NAME} PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/../include
 )
 
-target_link_libraries(${DMOD_MODULE_NAME} dmffs_if dmffs_rw_if dmfsi_if)
-dmod_link_modules(${DMOD_MODULE_NAME} dmosi)
+target_link_libraries(${DMOD_MODULE_NAME} dmffs_if dmffs_rw_if)
+dmod_link_modules(${DMOD_MODULE_NAME} dmfsi dmosi)
 
 # Register the test module with ctest: dmod_loader finds dmffs.dmf and its other dependencies in DMOD_DMF_DIR. The
 # test's exit code equals its number of failed steps (see dmod_add_test).

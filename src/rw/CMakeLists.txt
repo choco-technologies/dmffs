@@ -20,7 +20,6 @@ target_include_directories(${DMOD_MODULE_NAME} PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}
 )
 
-target_link_libraries(${DMOD_MODULE_NAME} dmfsi_if)
 
 # Locks with dmosi; talks to a block device node (dmdrvi: headers only)
-dmod_link_modules(${DMOD_MODULE_NAME} dmosi dmdrvi)
+dmod_link_modules(${DMOD_MODULE_NAME} dmfsi dmosi dmdrvi)
